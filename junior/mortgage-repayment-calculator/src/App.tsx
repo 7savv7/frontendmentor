@@ -85,16 +85,17 @@ function App() {
 
   return (
     <div className="min-h-svh lg:min-h-screen text-slate-700 flex justify-center items-center bg-slate-100">
-      <div className="flex flex-col lg:flex-row bg-white lg:rounded-3xl lg:overflow-hidden">
+      <div className="flex flex-col lg:flex-row bg-white lg:rounded-3xl lg:overflow-hidden lg:max-w-7/10">
         <div className="p-5 flex flex-col gap-5 lg:p-10 lg:w-1/2">
-          <div>
+          <div className="flex flex-col lg:flex-row lg:justify-between lg:items-center">
             <h1 className="font-bold text-slate-900 text-[1.4em]">
               Mortgage Calculator
             </h1>
+            
             <button
               onClick={clear}
               type="button"
-              className="underline underline-offset-2"
+              className="underline underline-offset-2 cursor-pointer"
             >
               Clear All
             </button>
@@ -126,56 +127,58 @@ function App() {
             <p className="text-red font-medium mt-3">{error.errorAmount}</p>
           </div>
 
-          <div>
-            <label htmlFor="term">Mortgage Term</label>
+          <div className="flex flex-col gap-5 lg:flex-row">
+            <div className="lg:w-full">
+              <label htmlFor="term">Mortgage Term</label>
 
-            <div
-              className={`w-full border rounded-md flex overflow-hidden mt-2 
+              <div
+                className={`w-full border rounded-md flex overflow-hidden mt-2 
             ${error.errorTerm ? "border-red" : "border-slate-700"}`}
-            >
-              <input
-                type="number"
-                min={0}
-                value={term != null ? term : ""}
-                onChange={(e) => setTerm(Number(e.target.value))}
-                id="term"
-                className="w-full h-full p-2.5 outline-none text-slate-900 font-bold"
-              />
-
-              <p
-                className={`${error.errorTerm ? "bg-red text-white" : "bg-slate-100"} p-2 px-4 font-bold`}
               >
-                years
-              </p>
+                <input
+                  type="number"
+                  min={0}
+                  value={term != null ? term : ""}
+                  onChange={(e) => setTerm(Number(e.target.value))}
+                  id="term"
+                  className="w-full h-full p-2.5 outline-none text-slate-900 font-bold"
+                />
+
+                <p
+                  className={`${error.errorTerm ? "bg-red text-white" : "bg-slate-100"} p-2 px-4 font-bold`}
+                >
+                  years
+                </p>
+              </div>
+
+              <p className="text-red font-medium mt-3">{error.errorTerm}</p>
             </div>
 
-            <p className="text-red font-medium mt-3">{error.errorTerm}</p>
-          </div>
+            <div className="lg:w-full">
+              <label htmlFor="rate">Interest Rate</label>
 
-          <div>
-            <label htmlFor="rate">Interest Rate</label>
-
-            <div
-              className={`w-full border rounded-md flex overflow-hidden mt-2 
+              <div
+                className={`w-full border rounded-md flex overflow-hidden mt-2 
             ${error.errorRate ? "border-red" : "border-slate-700"}`}
-            >
-              <input
-                type="number"
-                min={0}
-                value={rate != null ? rate : ""}
-                onChange={(e) => setRate(Number(e.target.value))}
-                id="rate"
-                className="w-full h-full p-2.5 outline-none text-slate-900 font-bold"
-              />
-
-              <p
-                className={`${error.errorRate ? "bg-red text-white" : "bg-slate-100"} p-2 px-4 font-bold`}
               >
-                %
-              </p>
-            </div>
+                <input
+                  type="number"
+                  min={0}
+                  value={rate != null ? rate : ""}
+                  onChange={(e) => setRate(Number(e.target.value))}
+                  id="rate"
+                  className="w-full h-full p-2.5 outline-none text-slate-900 font-bold"
+                />
 
-            <p className="text-red font-medium mt-3">{error.errorRate}</p>
+                <p
+                  className={`${error.errorRate ? "bg-red text-white" : "bg-slate-100"} p-2 px-4 font-bold`}
+                >
+                  %
+                </p>
+              </div>
+
+              <p className="text-red font-medium mt-3">{error.errorRate}</p>
+            </div>
           </div>
 
           <div className="flex flex-col gap-3">
@@ -212,14 +215,15 @@ function App() {
           <button
             type="button"
             onClick={CalculateResults}
-            className="cursor-pointer rounded-full bg-lime flex items-center justify-center p-3 font-bold text-slate-900 gap-2"
+            className="cursor-pointer rounded-full bg-lime flex items-center justify-center p-3 
+            font-bold text-slate-900 gap-2 lg:max-w-7/10"
           >
             <img src="/images/icon-calculator.svg" alt="calculator" /> Calculate
             Repayments
           </button>
         </div>
 
-        <div className="bg-slate-900/95 p-5 text-white lg:w-1/2 lg:p-10 flex items-center rounded-bl-[100px]">
+        <div className="bg-slate-900/95 p-5 text-white lg:w-1/2 lg:p-10 flex items-center lg:rounded-bl-[100px]">
           {results ? (
             <div className="flex flex-col gap-5 text-slate-300">
               <p className="font-bold text-[1.2em] text-white">Your results</p>
