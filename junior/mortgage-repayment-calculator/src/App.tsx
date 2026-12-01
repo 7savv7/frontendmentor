@@ -85,7 +85,7 @@ function App() {
 
   return (
     <div className="min-h-svh lg:min-h-screen text-slate-700 flex justify-center items-center bg-slate-100">
-      <div className="flex flex-col lg:flex-row bg-white lg:rounded-3xl lg:overflow-hidden lg:max-w-7/10">
+      <div className="flex flex-col lg:flex-row bg-white lg:rounded-3xl lg:overflow-hidden lg:max-w-7/10 lg:shadow-xl">
         <div className="p-5 flex flex-col gap-5 lg:p-10 lg:w-1/2">
           <div className="flex flex-col lg:flex-row lg:justify-between lg:items-center">
             <h1 className="font-bold text-slate-900 text-[1.4em]">
@@ -193,7 +193,7 @@ function App() {
               <div
                 onClick={() => setType(option)}
                 key={option}
-                className={`w-full border rounded-md p-2.5 px-4 flex gap-4 items-center 
+                className={`cursor-pointer w-full border rounded-md p-2.5 px-4 flex gap-4 items-center 
               ${type === option && "border-lime bg-lime/10"}`}
               >
                 <div
@@ -237,7 +237,7 @@ function App() {
               <div className="bg-slate-900 p-5 border-t-5 border-lime rounded-lg">
                 <div>
                   <p>Your monthly repayments</p>
-                  <p className="text-lime font-bold text-[1.6em] border-b border-slate-700 pb-3 mb-3">
+                  <p className="text-lime font-bold text-[1.6em] border-b border-slate-700 pb-3 mb-3 lg:text-[3em]">
                     £
                     {new Intl.NumberFormat("en-US").format(
                       Number(price[0].toFixed(2)),
