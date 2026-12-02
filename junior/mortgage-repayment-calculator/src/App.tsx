@@ -105,11 +105,11 @@ function App() {
             <label htmlFor="amount">Mortgage Amount</label>
 
             <div
-              className={`w-full border rounded-md flex overflow-hidden mt-2 
-            ${error.errorAmount ? "border-red" : "border-slate-700"}`}
+              className={`group w-full border rounded-md flex overflow-hidden mt-2 
+            ${error.errorAmount ? "border-red" : "border-slate-700"} hover:border-slate-900 focus-within:border-lime`}
             >
               <p
-                className={`${error.errorAmount ? "bg-red text-white" : "bg-slate-100"} p-2 px-4 font-bold`}
+                className={`${error.errorAmount ? "bg-red text-white" : "bg-slate-100"} p-2 px-4 font-bold group-focus-within:bg-lime`}
               >
                 £
               </p>
@@ -132,8 +132,8 @@ function App() {
               <label htmlFor="term">Mortgage Term</label>
 
               <div
-                className={`w-full border rounded-md flex overflow-hidden mt-2 
-            ${error.errorTerm ? "border-red" : "border-slate-700"}`}
+                className={`group w-full border rounded-md flex overflow-hidden mt-2 
+            ${error.errorTerm ? "border-red" : "border-slate-700"} hover:border-slate-900 focus-within:border-lime`}
               >
                 <input
                   type="number"
@@ -145,7 +145,7 @@ function App() {
                 />
 
                 <p
-                  className={`${error.errorTerm ? "bg-red text-white" : "bg-slate-100"} p-2 px-4 font-bold`}
+                  className={`${error.errorTerm ? "bg-red text-white" : "bg-slate-100"} p-2 px-4 font-bold group-focus-within:bg-lime`}
                 >
                   years
                 </p>
@@ -158,8 +158,8 @@ function App() {
               <label htmlFor="rate">Interest Rate</label>
 
               <div
-                className={`w-full border rounded-md flex overflow-hidden mt-2 
-            ${error.errorRate ? "border-red" : "border-slate-700"}`}
+                className={`group w-full border rounded-md flex overflow-hidden mt-2 
+            ${error.errorRate ? "border-red" : "border-slate-700"} hover:border-slate-900 focus-within:border-lime`}
               >
                 <input
                   type="number"
@@ -171,7 +171,7 @@ function App() {
                 />
 
                 <p
-                  className={`${error.errorRate ? "bg-red text-white" : "bg-slate-100"} p-2 px-4 font-bold`}
+                  className={`${error.errorRate ? "bg-red text-white" : "bg-slate-100"} p-2 px-4 font-bold group-focus-within:bg-lime`}
                 >
                   %
                 </p>
@@ -194,7 +194,7 @@ function App() {
                 onClick={() => setType(option)}
                 key={option}
                 className={`cursor-pointer w-full border rounded-md p-2.5 px-4 flex gap-4 items-center 
-              ${type === option && "border-lime bg-lime/10"}`}
+              ${type === option && "border-lime bg-lime/10"} hover:border-lime`}
               >
                 <div
                   className={`w-4 h-4 border rounded-full flex items-center justify-center 
@@ -216,7 +216,7 @@ function App() {
             type="button"
             onClick={CalculateResults}
             className="cursor-pointer rounded-full bg-lime flex items-center justify-center p-3 
-            font-bold text-slate-900 gap-2 lg:max-w-7/10"
+            font-bold text-slate-900 gap-2 lg:max-w-7/10 hover:bg-lime/50"
           >
             <img src="/images/icon-calculator.svg" alt="calculator" /> Calculate
             Repayments
