@@ -295,5 +295,14 @@
         "frontendmentor": "https://www.frontendmentor.io/solutions/rest-countries-api-TECsLWhqL1",
         "github": "https://github.com/7savv7/frontendmentor/tree/main/newbie/recipe-page",
         "link": "https://rest-countries-api-tau-one.vercel.app/"
+    },
+    {
+        "title": "mortgage-repayment-calculator",
+        "difficulty": "junior",
+        "image": "images/mortgage-repayment-calculator.png",
+        "tools": ["react", "tailwindcss", "typescript"],
+        "frontendmentor": "https://www.frontendmentor.io/solutions/rest-countries-api-TECsLWhqL1",
+        "github": "https://github.com/7savv7/frontendmentor/tree/main/junior/mortgage-repayment-calculator",
+        "link": "https://rest-countries-api-tau-one.vercel.app/"
     }
 ]
