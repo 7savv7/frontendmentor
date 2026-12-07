@@ -6,3 +6,8 @@
   --color-grayish-blue: hsl(212, 23%, 69%);
   --color-light-grayish-blue: hsl(210, 46%, 95%);
 }
+
+body {
+  font-family: Manrope, sans-serif;
+  font-size: 13px;
+}

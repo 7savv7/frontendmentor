@@ -1,5 +1,9 @@
 function App() {
-  return <div>Hey</div>;
+  return (
+    <div className="min-h-svh lg:min-h-screen flex items-center justify-center">
+      <div>Hey</div>
+    </div>
+  );
 }
 
 export default App;
