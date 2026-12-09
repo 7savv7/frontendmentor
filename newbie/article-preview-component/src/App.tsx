@@ -1,10 +1,10 @@
 function App() {
   return (
     <div className="min-h-svh lg:min-h-screen flex items-center justify-center bg-light-grayish-blue p-5">
-      <div className="bg-white shadow-xl">
+      <div className="bg-white shadow-xl rounded-xl overflow-hidden">
         <img src="/images/drawers.jpg" alt="drawers" />
 
-        <div>
+        <div className="p-8 flex flex-col gap-5">
           <h1>
             Shift the overall look and feel by adding these wonderful touches to
             furniture in your home
@@ -16,9 +16,9 @@ function App() {
             you make any room feel complete.
           </p>
 
-          <div>
-            <div>
-              <img src="/images/avatar-michelle.jpg" alt="michelle" />
+          <div className="flex justify-between items-center">
+            <div className="flex justify-between items-center gap-5">
+              <img src="/images/avatar-michelle.jpg" alt="michelle" className="rounded-full w-12 h-12" />
 
               <div>
                 <p>Michelle Appleton</p>
