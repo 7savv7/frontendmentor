@@ -27,7 +27,9 @@ function App() {
               </div>
             </div>
 
-            <p>Share</p>
+            <div className="bg-light-grayish-blue p-2 rounded-full">
+              <img src="/images/icon-share.svg" alt="share" />
+            </div>
           </div>
         </div>
       </div>
