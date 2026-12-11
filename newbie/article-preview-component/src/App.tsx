@@ -5,12 +5,12 @@ function App() {
         <img src="/images/drawers.jpg" alt="drawers" />
 
         <div className="p-8 flex flex-col gap-5">
-          <h1>
+          <h1 className="text-[1.4em] text-very-dark-grayish-blue font-bold">
             Shift the overall look and feel by adding these wonderful touches to
             furniture in your home
           </h1>
 
-          <p>
+          <p className="text-desaturated-dark-blue">
             Ever been in a room and felt like something was missing? Perhaps it
             felt slightly bare and uninviting. I’ve got some simple tips to help
             you make any room feel complete.
@@ -21,9 +21,9 @@ function App() {
               <img src="/images/avatar-michelle.jpg" alt="michelle" className="rounded-full w-12 h-12" />
 
               <div>
-                <p>Michelle Appleton</p>
+                <p className="text-very-dark-grayish-blue font-bold">Michelle Appleton</p>
 
-                <p>28 Jun 2020</p>
+                <p className="text-desaturated-dark-blue">28 Jun 2020</p>
               </div>
             </div>
 
