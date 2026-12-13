@@ -21,10 +21,12 @@ function App() {
             </p>
           </div>
 
-          <div className={`flex justify-between items-center p-8 py-5 ${clicked && "bg-very-dark-grayish-blue"}`}>
+          <div
+            className={`flex justify-between items-center p-8 py-5 ${clicked && "bg-very-dark-grayish-blue"}`}
+          >
             {clicked ? (
               <div className="flex items-center gap-4">
-                <p className="tracking-[6px]">SHARE</p>
+                <p className="tracking-[6px] text-grayish-blue">SHARE</p>
                 <img src="/images/icon-facebook.svg" alt="facebook" />
                 <img src="/images/icon-twitter.svg" alt="twitter" />
                 <img src="/images/icon-pinterest.svg" alt="pinterest" />
@@ -49,9 +51,15 @@ function App() {
 
             <div
               onClick={() => setClicked((prev) => !prev)}
-              className="bg-light-grayish-blue p-2 rounded-full"
+              className={`${clicked ? "bg-desaturated-dark-blue" : "bg-light-grayish-blue"} p-2 rounded-full`}
             >
-              <img src="/images/icon-share.svg" alt="share" />
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15">
+                <path
+                  className={`${clicked ? "fill-light-grayish-blue" : "fill-desaturated-dark-blue"}`}
+                  fill="#6E8098"
+                  d="M15 6.495L8.766.014V3.88H7.441C3.33 3.88 0 7.039 0 10.936v2.049l.589-.612C2.59 10.294 5.422 9.11 8.39 9.11h.375v3.867L15 6.495z"
+                />
+              </svg>
             </div>
           </div>
         </div>
