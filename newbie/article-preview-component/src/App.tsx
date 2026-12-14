@@ -4,7 +4,7 @@ function App() {
   const [clicked, setClicked] = useState<boolean>(false);
   return (
     <div className="min-h-svh lg:min-h-screen flex items-center justify-center bg-light-grayish-blue p-5">
-      <div className="bg-white shadow-xl rounded-xl overflow-hidden">
+      <div className="bg-white shadow-xl rounded-xl overflow-hidden flex flex-col lg:flex-row lg:max-w-5/10">
         <img src="/images/drawers.jpg" alt="drawers" />
 
         <div className="flex flex-col gap-5">
