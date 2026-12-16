@@ -4,11 +4,11 @@ function App() {
   const [clicked, setClicked] = useState<boolean>(false);
   return (
     <div className="min-h-svh lg:min-h-screen flex items-center justify-center bg-light-grayish-blue p-5">
-      <div className="bg-white shadow-xl rounded-xl overflow-hidden flex flex-col lg:flex-row lg:max-w-5/10 lg:max-h-[528px]">
+      <div className="bg-white shadow-xl rounded-xl flex flex-col lg:flex-row lg:max-w-5/10 lg:max-h-[528px]">
         <img
           src="/images/drawers.jpg"
           alt="drawers"
-          className="lg:w-4/10 object-cover"
+          className="lg:w-4/10 object-cover rounded-tr-xl lg:rounded-tr-none lg:rounded-bl-xl rounded-tl-xl"
         />
 
         <div className="flex flex-col gap-5 lg:flex-1 lg:w-full">
@@ -45,7 +45,7 @@ function App() {
             <div className="lg:relative">
               <div
                 onClick={() => setClicked((prev) => !prev)}
-                className={`${clicked ? "bg-desaturated-dark-blue" : "bg-light-grayish-blue"} p-2 rounded-full relative z-10`}
+                className={`transition-all ${clicked ? "bg-desaturated-dark-blue" : "bg-light-grayish-blue"} p-2 rounded-full relative z-10`}
               >
                 <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15">
                   <path
@@ -59,12 +59,20 @@ function App() {
               {clicked && (
                 <div
                   className="flex items-center gap-4 absolute z-2 bottom-0 left-0 h-full w-full
-                bg-very-dark-grayish-blue p-8"
+                bg-very-dark-grayish-blue p-8 lg:-left-30 lg:w-60 lg:bottom-full lg:mb-5 lg:rounded-lg transition-all"
                 >
-                  <p className="tracking-[6px] text-grayish-blue">SHARE</p>
-                  <img src="/images/icon-facebook.svg" alt="facebook" />
-                  <img src="/images/icon-twitter.svg" alt="twitter" />
-                  <img src="/images/icon-pinterest.svg" alt="pinterest" />
+                  <div className="flex items-center gap-4 relative">
+                    <p className="tracking-[6px] text-grayish-blue">SHARE</p>
+                    <img src="/images/icon-facebook.svg" alt="facebook" />
+                    <img src="/images/icon-twitter.svg" alt="twitter" />
+                    <img src="/images/icon-pinterest.svg" alt="pinterest" />
+
+                    <div
+                      className="w-5 h-5 absolute -bottom-10 left-22.5
+                      border-l-[15px] border-l-transparent border-r-[15px] border-r-transparent 
+                      border-t-[15px] border-t-very-dark-grayish-blue"
+                    ></div>
+                  </div>
                 </div>
               )}
             </div>
