@@ -45,7 +45,7 @@ function App() {
             <div className="lg:relative">
               <div
                 onClick={() => setClicked((prev) => !prev)}
-                className={`transition-all ${clicked ? "bg-desaturated-dark-blue" : "bg-light-grayish-blue"} p-2 rounded-full relative z-10`}
+                className={`cursor-pointer transition-all ${clicked ? "bg-desaturated-dark-blue" : "bg-light-grayish-blue"} p-2 rounded-full relative z-10`}
               >
                 <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15">
                   <path
@@ -59,13 +59,26 @@ function App() {
               {clicked && (
                 <div
                   className="flex items-center gap-4 absolute z-2 bottom-0 left-0 h-full w-full
-                bg-very-dark-grayish-blue p-8 lg:-left-30 lg:w-60 lg:bottom-full lg:mb-5 lg:rounded-lg transition-all"
+                bg-very-dark-grayish-blue p-8 lg:-left-30 lg:w-60 lg:bottom-full lg:mb-5 lg:rounded-lg transition-all
+                rounded-bl-xl rounded-br-xl"
                 >
                   <div className="flex items-center gap-4 relative">
                     <p className="tracking-[6px] text-grayish-blue">SHARE</p>
-                    <img src="/images/icon-facebook.svg" alt="facebook" />
-                    <img src="/images/icon-twitter.svg" alt="twitter" />
-                    <img src="/images/icon-pinterest.svg" alt="pinterest" />
+                    <img
+                      src="/images/icon-facebook.svg"
+                      alt="facebook"
+                      className="cursor-pointer"
+                    />
+                    <img
+                      src="/images/icon-twitter.svg"
+                      alt="twitter"
+                      className="cursor-pointer"
+                    />
+                    <img
+                      src="/images/icon-pinterest.svg"
+                      alt="pinterest"
+                      className="cursor-pointer"
+                    />
 
                     <div
                       className="w-5 h-5 absolute -bottom-10 left-22.5
