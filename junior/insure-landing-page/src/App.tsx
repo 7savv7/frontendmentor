@@ -1,5 +1,11 @@
+import Header from "./Header";
+
 function App() {
-  return <div>Hey</div>;
+  return (
+    <div>
+      <Header />
+    </div>
+  );
 }
 
 export default App;
