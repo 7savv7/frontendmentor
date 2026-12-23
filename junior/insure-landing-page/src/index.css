@@ -8,3 +8,7 @@
   --color-gray-700: hsl(273, 4%, 51%);
   --color-gray-50: hsl(0, 0%, 98%);
 }
+
+body {
+  font-family: Karla, sans-serif;
+}
