@@ -3,7 +3,7 @@ import { useState } from "react";
 const Header = () => {
   const [open, setOpen] = useState(false);
   return (
-    <div className="flex justify-between items-center p-5 bg-white relative">
+    <div className="flex justify-between items-center p-5 bg-white relative lg:px-25">
       <svg xmlns="http://www.w3.org/2000/svg" width="112" height="18">
         <path
           fill="#2C2830"
@@ -12,19 +12,27 @@ const Header = () => {
       </svg>
 
       <div
-        className={`${!open ? "h-0 p-0" : "h-[calc(100svh-100%)] p-10"} transition-all duration-500 absolute top-full left-0 w-full
-       bg-gray-950 bg-[url(/images/bg-pattern-mobile-nav.svg)] bg-no-repeat bg-bottom bg-size-[100%_auto]
-       text-white text-center`}
+        className={`${!open ? "h-0 p-0" : "h-[calc(100svh-100%)] p-10"} transition-all duration-500 absolute 
+        top-full left-0 w-full bg-gray-950 bg-[url(/images/bg-pattern-mobile-nav.svg)] bg-no-repeat bg-bottom 
+        bg-size-[100%_auto] text-white text-center z-10 lg:static lg:w-fit lg:h-fit lg:text-gray-700 lg:bg-none lg:bg-transparent`}
       >
-        <ul className="flex flex-col gap-5 uppercase">
+        <ul
+          className="flex flex-col gap-5 uppercase lg:flex-row lg:items-center lg:gap-8 
+          [&>li]:cursor-pointer [&>li:not(li:last-child)]:hover:text-black [&>li:not(li:last-child)]:transition-all"
+        >
           <li>How we work</li>
           <li>Blog</li>
           <li>Account</li>
-          <li className="border-2 p-2">View plans</li>
+          <li
+            className="border-2 p-2 lg:border-black lg:text-black lg:py-1 lg:px-4 
+            hover:text-white hover:bg-black transition-all"
+          >
+            View plans
+          </li>
         </ul>
       </div>
 
-      <div onClick={() => setOpen((prev) => !prev)}>
+      <div className="lg:hidden" onClick={() => setOpen((prev) => !prev)}>
         {!open ? (
           <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32">
             <g fill="none" fillRule="evenodd">
