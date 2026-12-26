@@ -14,7 +14,8 @@ const Header = () => {
       <div
         className={`${!open ? "h-0 p-0" : "h-[calc(100svh-100%)] p-10"} transition-all duration-500 absolute 
         top-full left-0 w-full bg-gray-950 bg-[url(/images/bg-pattern-mobile-nav.svg)] bg-no-repeat bg-bottom 
-        bg-size-[100%_auto] text-white text-center z-10 lg:static lg:w-fit lg:h-fit lg:text-gray-700 lg:bg-none lg:bg-transparent`}
+        bg-size-[100%_auto] text-white text-center z-10 lg:static lg:w-fit lg:h-fit lg:text-gray-700 
+        lg:bg-none lg:bg-transparent overflow-hidden`}
       >
         <ul
           className="flex flex-col gap-5 uppercase lg:flex-row lg:items-center lg:gap-8 
