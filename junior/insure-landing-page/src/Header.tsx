@@ -1,9 +1,17 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const Header = () => {
   const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "auto";
+    return () => {
+      document.body.style.overflow = "auto";
+    };
+  }, [open]);
+
   return (
-    <div className="flex justify-between items-center p-5 bg-white relative lg:px-25">
+    <div className="flex justify-between items-center p-5 bg-white sticky top-0 z-5 lg:px-25">
       <svg xmlns="http://www.w3.org/2000/svg" width="112" height="18">
         <path
           fill="#2C2830"
