@@ -1,3 +1,4 @@
+import Content from "./Content";
 import Header from "./Header";
 import Intro from "./Intro";
 
@@ -6,6 +7,7 @@ function App() {
     <div>
       <Header />
       <Intro />
+      <Content />
     </div>
   );
 }
